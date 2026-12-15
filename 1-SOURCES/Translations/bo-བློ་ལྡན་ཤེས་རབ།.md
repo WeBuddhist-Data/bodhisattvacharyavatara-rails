@@ -17,7 +17,6 @@ bdrc_work_id: MW3KG198
 text_id: 0lvicjSqSLdtXCZQjSYvj
 edition_id: 3rCvwAoWrzKGlIQdtLjCu
 toc_id: TihAXeCXX5XQzQGwL2M0C
-
 ---
 # ༄༅། །བྱང་ཆུབ་སེམས་དཔའི་སྤྱོད་པ་ལ་འཇུག་པ་བཞུགས་སོ། ། ^0
 
