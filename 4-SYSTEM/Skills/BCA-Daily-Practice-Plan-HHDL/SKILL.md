@@ -42,6 +42,21 @@ A stem ending in the vowel-suffix འ takes འོ་ with contraction (e.g. ད
 | `mcp__gemini-mcp__gemini_generate`                                   | The tool that must actually produce the Tibetan prose for Sections 2, 4, and 6. Takes a `prompt` string (and an optional `model`). Call it with the assembled grounding + constraints; do not skip the call and write the prose yourself.                                                                                               |
 | `references/tibetan-numerals-and-ordinals.md` (in this skill folder) | Cardinal/ordinal number formation, chapter-name table, and the day→chapter→folder map.                                                                                                                                                                                                                                                  |
 | `scripts/count_syllables.py` (in this skill folder)                  | Approximate Tibetan syllable counter, used to enforce the hard syllable ceilings in Sections 4 and 6.                                                                                                                                                                                                                                   |
+| `scripts/plan_helper.py` (in this skill folder)                      | Batch helper that does every mechanical step of Phases 1, 3 and 4 (see "Batch helper" below). It never writes prose: Sections 2, 4 and 6 still come from `gemini_generate`.                                                                                                                                                            |
+
+---
+
+## Batch helper — `scripts/plan_helper.py` (recommended for more than one day)
+
+The helper implements this file's rules in code, so a multi-day run needs one `gemini_generate` call per day instead of hand-assembling each one. It does not replace the rules: everything below still applies, and the agent still reads each result for content (hook specific to the day, action that enacts the chosen verse, tag that fits) before accepting it. Run it from the vault root with `PYTHONIOENCODING=utf-8` on Windows.
+
+1. **`python 4-SYSTEM/Skills/BCA-Daily-Practice-Plan-HHDL/scripts/plan_helper.py prep 171-201`** — per day: schedule lookup, file location + filename consistency check, verse extraction from the root text, citation phrase, title line, and condensed commentary grounding from `2-RAILS/Verses/*-summary.md` (citations and markup stripped). Writes `day-N.json` and `day-N.prompt.txt` to the work folder (`$HHDL_WORK`, else `<system temp>/bca-hhdl-work` — never inside the vault). Days the schedule cannot express as one verse range (e.g. Day 1, `Prologue, 1.1–1.3`) are reported as STOPPED and skipped; do those by hand.
+2. **Generate (agent).** Open `day-N.prompt.txt`, replace `{DISTINCT}` with one line on what is distinctive or vivid in that day's verses (Section 2's "feed the generator something specific" rule), send the whole prompt to `mcp__gemini-mcp__gemini_generate`, and save the raw reply as `day-N.out.txt` in the work folder. The prompt asks for all three generated sections at once as labelled blocks (`===HOOK===`, `===EXTENDED_TYPE===`, `===EXTENDED===`, `===PRACTICE_VERSE===`, `===ACTION===`, `===TAG===`, `===EXPLANATION===`).
+3. **`python …/plan_helper.py assemble 171`** — parses the blocks; applies only the mechanical fixes this file allows (ending particle ↔ suffix letter, double shad, `༎` → `།།`, a citation repeated in the hook, tag wrapped as `_(tag)_`); prepends Section 2's prefix + citation and Section 4's fixed opening phrase; inserts Sections 1, 3, 5 and the Section 6 verse from source; checks syllable ceilings, tag list, first-person action and Tibetan-only prose; and overwrites the day file only if every check passes. `--dry-run` writes `day-N.md` to the work folder instead.
+4. **If a part fails review,** regenerate just that part with `gemini_generate`, edit its block in `day-N.out.txt`, and run `assemble` again — never type the replacement prose yourself.
+5. **`python …/plan_helper.py check 171-201`** — independent Phase 4 check of the files as written, re-derived from the sources: heading order, Sections 1/5 byte-identical, Section 2 prefix + citation, Section 3 and the Section 6 verse identical to the root text, Section 4 phrase and ≤300 syllables, action ≤30 syllables and `ངས་དེ་རིང་`, `_(tag)_` from the list, no `༎`, no non-Tibetan text or numerals, no particle mismatch, no leftover markup. It cannot judge content quality — that part of Phase 4 stays with the agent.
+
+Day arguments accept `171`, `171-201` or `171,175,180-182`.
 
 ---
 
@@ -159,9 +174,10 @@ verses today's practice covers, and (b) makes the reader want to engage with the
 **Build the citation phrase first**, before calling the generator. Using the
 ordinal tables in `references/tibetan-numerals-and-ordinals.md`, convert the chapter number and the start/end verse numbers to their Tibetan ordinal-word forms, then compose:
 
-- Multi-verse day: `ལེའུ་[chapter-ordinal]འི་ཚིགས་བཅད་[start-ordinal]་ནས་[end-ordinal]་བར་ཚིགས་བཅད་[count-cardinal]་གྱི་ཐོག་ལ་ཡིན།`
-  — e.g. chapter 2, verses 35–37 → `ལེའུ་གཉིས་པའི་ཚིགས་བཅད་སོ་ལྔ་པ་ནས་སོ་བདུན་པ་བར་ཚིགས་བཅད་གསུམ་གྱི་ཐོག་ལ་ཡིན།`
-- Single-verse day: `ལེའུ་[chapter-ordinal]འི་ཚིགས་བཅད་[verse-ordinal]་གྱི་ཐོག་ལ་ཡིན།`
+- Multi-verse day: `ལེའུ་[chapter-ordinal]འི་ཚིགས་བཅད་[start-ordinal]་ནས་[end-ordinal]་བར་ཚིགས་བཅད་[count-cardinal]་[genitive]་ཐོག་ལ་ཡིན།`
+  — e.g. chapter 2, verses 35–37 → `ལེའུ་གཉིས་པའི་ཚིགས་བཅད་སོ་ལྔ་པ་ནས་སོ་བདུན་པ་བར་ཚིགས་བཅད་གསུམ་གྱི་ཐོག་ལ་ཡིན།`; verses 1–2 → `…ཚིགས་བཅད་གཉིས་ཀྱི་ཐོག་ལ་ཡིན།`
+- Single-verse day: `ལེའུ་[chapter-ordinal]འི་ཚིགས་བཅད་[verse-ordinal][genitive]་ཐོག་ལ་ཡིན།` — e.g. verse 58 → `…ཚིགས་བཅད་ང་བརྒྱད་པའི་ཐོག་ལ་ཡིན།`
+- `[genitive]` follows the last letter of the word before it: `ཀྱི` after ག ད བ ས (`གཉིས་ཀྱི`), `གྱི` after ང ན མ ར ལ (`གསུམ་གྱི`), and `འི` fused with no tsheg after a vowel ending (`ལྔ་པའི`). `scripts/plan_helper.py` applies this automatically.
 
 Double-check this phrase by hand — ordinal formation is irregular and easy to get wrong by guessing (see the worked examples in the reference file).
 
