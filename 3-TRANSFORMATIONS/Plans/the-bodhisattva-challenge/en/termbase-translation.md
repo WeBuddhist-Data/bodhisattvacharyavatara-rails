@@ -389,7 +389,7 @@ All terms pending on 2026-10-27 were approved and promoted into the tables above
 | མཁས་པ་ | the wise | Day 152 | pending |
 | སྐྱོན་བརྗོད་ | criticize | Day 153 | pending |
 | གཡེང་བ་ / རྣམ་གཡེང་ | distraction | Day 154 | pending |
-| སྐྱོ་བ་ | weariness (with samsara) | Day 154 | pending |
+| སྐྱོ་བ་ | weariness (with samsara); plain tiredness of mind is also weariness (Day 182) | Day 154 | pending |
 | དགེ་བའི་རྩ་བ་ | roots of goodness | Day 154 | pending |
 | བཀུར་སྟི་ | respect | Day 155 | pending |
 | འཆིང་བ་ | bondage | Day 155 | pending |
