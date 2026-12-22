@@ -426,3 +426,19 @@ All terms pending on 2026-10-27 were approved and promoted into the tables above
 | མཐོ་རིས་ | the higher realms | Day 169 | pending |
 | གོ་འཕང་ | state (of a buddha) | Day 169 | pending |
 | འཁོར་ལོས་སྒྱུར་བའི་རྒྱལ་པོ་ | universal monarch | Day 170 | pending |
+| བརྩོན་འགྲུས་ | diligence | Day 171 | pending |
+| ཡེ་ཤེས་ | wisdom (as in merit and wisdom) | Day 171 | pending |
+| སྙོམ་ལས་ | idleness | Day 172 | pending |
+| ཤན་པ་ | butcher | Day 172 | pending |
+| ཕྱིར་བཤོལ་ | putting things off | Day 173 | pending |
+| ཆོས་སྤྱོད་ | Dharma practice | Day 173 | pending |
+| རང་དབང་ | having control over ourselves | Day 174 | pending |
+| འགྱོད་པ་ | regret | Day 174 | pending |
+| རྣམ་སྨིན་ | ripened result | Day 175 | pending |
+| ཤེས་བཞིན་ | (here) a clear mind | Day 175 | pending |
+| བཟོད་སྲན་ | patiently bear | Day 175 | pending |
+| ཕྱིན་ཅི་ལོག་ | the wrong way round | Day 175 | pending |
+| ཚོགས་གཉིས་ | the two stores (of merit and wisdom) | Day 171 | pending |
+| སྒྱིད་ལུག་ | discouragement | Day 171 | pending |
+| བདག་ཉིད་བརྙས་པ་ | putting ourselves down | Day 171 | pending |
+| སྤྲོ་བ་ | joy (in doing good) | Day 171 | pending |
