@@ -1,11 +1,13 @@
 ---
 name: canva-challenge-story-pages
-description: Add daily Bodhisattva-Challenge story pages to the Canva Instagram Story design from the Dalai Lama track day files and the day<N>.png pictures, or re-centre pictures on existing pages. Use when asked to make, continue or fix Canva challenge story pages.
+description: Add daily Bodhisattva-Challenge story pages to the Canva Instagram Story design from the Dalai Lama track day files and the day<N>.png pictures, then download the finished pages as JPGs into the shareable-photos folder. Also re-centres pictures on existing pages. Use when asked to make, continue, fix or download Canva challenge story pages.
 ---
 
 # canva-challenge-story-pages
 
 Builds one Canva story page per challenge day by duplicating the previous page and replacing only the date, headline, verse and picture. Page number equals day number. A correct page looks like its neighbours in font, size and position, matches its day file character for character, and has the drawing exactly midway between the headline and the verse.
+
+The job runs from adding the pages to downloading them. It is not finished until the JPGs are in the download folder; do not wait to be asked for the download.
 
 ---
 
@@ -18,6 +20,7 @@ Builds one Canva story page per challenge day by duplicating the previous page a
 | Pictures | `day<N>.png` in the Canva folder <https://www.canva.com/folder/FAHP8jTaXGo> ("Photos for Challenge sharing") |
 | Text | `3-TRANSFORMATIONS/Plans/Dalai Lama/Chapter-<C> D<s>-D<e>/Day-<N>-Ch<C>-V<start>-<end>.md` |
 | Previous page | Page N−1 of the design: layout model and the date to continue from |
+| Download folder | `C:\Users\tiger\OneDrive\Documents\Works\ཡུན་རིང་ལས་འཆར།\WeBuddhist\Thumbnails and Sharing Pictures\02_Tibetan  Bodhisattva Daily Challenge Shareable Photos` (two spaces after "Tibetan") |
 
 If a day file, a section in it, or a picture is missing, stop and report which. Never invent text and never generate a substitute picture.
 
@@ -25,7 +28,10 @@ The human must be signed in to Canva in the browser being driven. Do not sign in
 
 ## Output
 
-Pages `<first>`–`<last>` of the Canva design, each following its previous page. No vault file is written or changed.
+1. Pages `<first>`–`<last>` of the Canva design, each following its previous page.
+2. One `<N>.jpg` per page in the download folder: 1080×1920, JPG quality 80, named by page number only (`171.jpg`).
+
+No vault file is written or changed.
 
 ---
 
@@ -63,6 +69,7 @@ Footer    unchanged from the duplicated page
 7. **Touch only the requested pages.** Report problems on other pages and wait for approval before changing them.
 8. **Keep the human's edits.** If a page differs from how it was left (for example a smaller headline font), fit the picture to it; do not revert it.
 9. **Never edit the day files** while building pages.
+10. **Download only the requested pages, and only after they pass the check** in step 15. Never replace a JPG already in the folder without asking the human.
 
 ---
 
@@ -93,16 +100,34 @@ Footer    unchanged from the duplicated page
 
 The script only reads the page. All edits are made with real clicks and typing, never by scripting the design.
 
+### Check
+
+15. Compare each page's date, headline, verse, reference and picture number against its day file. Confirm Canva shows "All changes saved" before going on: the export uses the saved version.
+
+### Download
+
+16. Export the requested pages with the Canva connector's `export-design`: design `DAHNqpY68AM`, type `jpg`, quality 80, width 1080, height 1920, `pages` set to the requested page numbers only. It returns one link per page; the links expire after a few hours.
+17. Save the returned links to a text file in the scratchpad, then run [`scripts/save_pages.py`](scripts/save_pages.py):
+
+    ```
+    python save_pages.py <first> <last> <urls.txt>
+    ```
+
+    It checks that every page is a 1080×1920 JPG, then saves them all as `<N>.jpg` in the download folder. If any page fails, or a file with that name already exists, it saves nothing and says why. Use `--overwrite` only after the human agrees, for example when a page was corrected after an earlier download.
+18. Open the saved JPGs (a contact sheet is enough) and check that each file shows its own day and that moved pictures are in their final position.
+
+If the Canva connector is not available, tell the human and ask them to connect it, or download through **Share → Download** in the editor with the same settings.
+
 ### Finish
 
-15. Compare each page's date, headline, verse, reference and picture number against its day file.
-16. Reset the viewport and report: pages made, any layout exception (widened verse box, rebalanced headline), and anything left unfinished. Canva can write to or clear the computer's clipboard during automated clicks; tell the human to check it before pasting.
+19. Reset the viewport and report: pages made, files downloaded and where, any layout exception (widened verse box, rebalanced headline), and anything left unfinished. Canva can write to or clear the computer's clipboard during automated clicks; tell the human to check it before pasting.
 
 ### Known traps
 
 - A click meant for **Position** can hit **Animate** and add an animation. Remove it if the panel that opens is not Position.
 - Canva may keep the previous picture's Y shown in the panel after deselection; trust `__check`, not the field.
-- If the script finds no pages, the zoom or viewport differs from step 2.
+- If the measuring script finds no pages, the zoom or viewport differs from step 2.
+- Page previews from the connector can lag behind the last edit. Read them again before concluding that a change was not saved.
 
 ---
 
@@ -114,4 +139,5 @@ The script only reads the page. All edits are made with real clicks and typing, 
 - [ ] Picture is within 10 px of centre between headline and verse
 - [ ] No verse line wraps and no headline leaves a lone word
 - [ ] No page outside the requested range was changed
+- [ ] Every requested page is saved as `<N>.jpg` (1080×1920) in the download folder, and no existing file was replaced without approval
 - [ ] Browser viewport reset and the clipboard warning given

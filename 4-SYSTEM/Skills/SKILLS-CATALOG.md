@@ -491,9 +491,9 @@ These skills are specific to the Bodhisattvacaryāvatāra vault and are not part
 → [`dalai-lama-plan-translation/SKILL.md`](dalai-lama-plan-translation/SKILL.md)
 
 ### `canva-challenge-story-pages` **[exists]**
-**Purpose:** Add daily Bodhisattva-Challenge story pages to the Canva Instagram Story design from the Dalai Lama track day files and the day<N>.png pictures, or re-centre pictures on existing pages.
+**Purpose:** Add daily Bodhisattva-Challenge story pages to the Canva Instagram Story design from the Dalai Lama track day files and the day<N>.png pictures, then download the finished pages as JPGs into the shareable-photos folder. Also re-centres pictures on existing pages.
 **Inputs:** Page range, the Canva design, `day<N>.png` pictures in the Canva folder, and the matching `Plans/Dalai Lama/Chapter-*/Day-<N>-*.md` files.
-**Outputs:** New or corrected pages in the Canva design; no vault files are changed. Bundles `scripts/canva-measure.js` for the centring measurement.
+**Outputs:** New or corrected pages in the Canva design, plus one `<N>.jpg` (1080×1920) per page in the OneDrive folder `02_Tibetan  Bodhisattva Daily Challenge Shareable Photos`; no vault files are changed. Bundles `scripts/canva-measure.js` for the centring measurement and `scripts/save_pages.py` for the download.
 → [`canva-challenge-story-pages/SKILL.md`](canva-challenge-story-pages/SKILL.md)
 
 ---
