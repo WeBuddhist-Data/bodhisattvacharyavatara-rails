@@ -455,3 +455,18 @@ All terms pending on 2026-10-27 were approved and promoted into the tables above
 | དཀའ་སྤྱད་ | hardship | Day 179 | pending |
 | བློ་སྟོབས་ | courage | Day 179 | pending |
 | སེར་སྣ་ | stinginess | Day 180 | pending |
+| གནས་ལུགས་ | how things really are | Day 181 | pending |
+| ལོག་རྟོག་ | wrong thinking | Day 181 | pending |
+| སྲོག་གཅོད་ | killing | Day 181 | pending |
+| སྲིད་པ་དང་ཞི་བའི་མཐའ་གཉིས་ | the two extremes of samsara and peace | Day 182 | pending |
+| འདུན་པ་ | aspiration | Day 182 | pending |
+| དཔུང་ཚོགས་བཞི་ | the four forces | Day 182 | pending |
+| ཉེས་པ་ | fault | Day 183 | pending |
+| ཡིད་ཆད་ | lose hope | Day 183 | pending |
+| རྟེན་འབྲེལ་ལམ་སྟེས་དབང་ | by good fortune or by chance | Day 184 | pending |
+| བསྟིང་ཚིག་ | sharp words (scolding) | Day 184 | pending |
+| སློབ་དཔོན་ཤེས་རབ་འབྱུང་གནས་བློ་གྲོས་ | Master Prajnakaramati | Day 185 | pending |
+| རྒྱལ་སྲས་ཐོགས་མེད་བཟང་པོ་ | Gyalse Thogme Zangpo | Day 185 | pending |
+| དགའ་སྟོན་ | celebration | Day 185 | pending |
+| བསྙེན་བཀུར་ | honoring and serving | Day 185 | pending |
+| ཟང་ཟིང་གི་སྦྱིན་པ་ | giving material things | Day 185 | pending |
