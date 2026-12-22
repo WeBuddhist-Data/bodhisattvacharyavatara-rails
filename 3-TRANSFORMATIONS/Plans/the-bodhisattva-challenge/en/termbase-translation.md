@@ -389,7 +389,7 @@ All terms pending on 2026-10-27 were approved and promoted into the tables above
 | མཁས་པ་ | the wise | Day 152 | pending |
 | སྐྱོན་བརྗོད་ | criticize | Day 153 | pending |
 | གཡེང་བ་ / རྣམ་གཡེང་ | distraction | Day 154 | pending |
-| སྐྱོ་བ་ | weariness (with samsara) | Day 154 | pending |
+| སྐྱོ་བ་ | weariness (with samsara); plain tiredness of mind is also weariness (Day 182) | Day 154 | pending |
 | དགེ་བའི་རྩ་བ་ | roots of goodness | Day 154 | pending |
 | བཀུར་སྟི་ | respect | Day 155 | pending |
 | འཆིང་བ་ | bondage | Day 155 | pending |
@@ -426,3 +426,74 @@ All terms pending on 2026-10-27 were approved and promoted into the tables above
 | མཐོ་རིས་ | the higher realms | Day 169 | pending |
 | གོ་འཕང་ | state (of a buddha) | Day 169 | pending |
 | འཁོར་ལོས་སྒྱུར་བའི་རྒྱལ་པོ་ | universal monarch | Day 170 | pending |
+| བརྩོན་འགྲུས་ | diligence | Day 171 | pending |
+| ཡེ་ཤེས་ | wisdom (as in merit and wisdom) | Day 171 | pending |
+| སྙོམ་ལས་ | idleness | Day 172 | pending |
+| ཤན་པ་ | butcher | Day 172 | pending |
+| ཕྱིར་བཤོལ་ | putting things off | Day 173 | pending |
+| ཆོས་སྤྱོད་ | Dharma practice | Day 173 | pending |
+| རང་དབང་ | having control over ourselves | Day 174 | pending |
+| འགྱོད་པ་ | regret | Day 174 | pending |
+| རྣམ་སྨིན་ | ripened result | Day 175 | pending |
+| ཤེས་བཞིན་ | (here) a clear mind | Day 175 | pending |
+| བཟོད་སྲན་ | patiently bear | Day 175 | pending |
+| ཕྱིན་ཅི་ལོག་ | the wrong way round | Day 175 | pending |
+| ཚོགས་གཉིས་ | the two stores (of merit and wisdom) | Day 171 | pending |
+| སྒྱིད་ལུག་ | discouragement | Day 171 | pending |
+| བདག་ཉིད་བརྙས་པ་ | putting ourselves down | Day 171 | pending |
+| སྤྲོ་བ་ | enthusiasm (for doing good) | Day 171 | pending |
+| མི་ལུས་ | human body | Day 176 | pending |
+| ངན་འགྲོ་ | the lower realms | Day 176 | pending |
+| མངོན་མཐོ་ | higher rebirth | Day 176 | pending |
+| ངེས་ལེགས་ | final goodness (liberation and awakening) | Day 176 | pending |
+| ལག་བཟངས་ཀྱིས་ཞུས་པའི་མདོ་ | the _Sutra Requested by Subahu_ (Subahupariprccha) | Day 177 | pending |
+| སེམས་ཞུམ་ | lose heart | Day 177 | pending |
+| ཡིད་ཆེས་ | trust | Day 177 | pending |
+| མ་རིག་པ་ | ignorance (English uses ignorance for རྨོངས་པ་ too; Hindi अज्ञान vs मोह) | Day 178 | pending |
+| ཕན་གནོད་ | benefit and harm | Day 178 | pending |
+| གཏར་བསྲེག་ | letting out blood and burning the wound | Day 179 | pending |
+| དཀའ་སྤྱད་ | hardship | Day 179 | pending |
+| བློ་སྟོབས་ | courage | Day 179 | pending |
+| སེར་སྣ་ | stinginess | Day 180 | pending |
+| གནས་ལུགས་ | how things really are | Day 181 | pending |
+| ལོག་རྟོག་ | wrong thinking | Day 181 | pending |
+| སྲོག་གཅོད་ | killing | Day 181 | pending |
+| སྲིད་པ་དང་ཞི་བའི་མཐའ་གཉིས་ | the two extremes of samsara and peace | Day 182 | pending |
+| འདུན་པ་ | aspiration | Day 182 | pending |
+| དཔུང་ཚོགས་བཞི་ | the four forces | Day 182 | pending |
+| ཉེས་པ་ | fault | Day 183 | pending |
+| ཡིད་ཆད་ | lose hope | Day 183 | pending |
+| རྟེན་འབྲེལ་ལམ་སྟེས་དབང་ | by good fortune or by chance | Day 184 | pending |
+| བསྟིང་ཚིག་ | sharp words (scolding) | Day 184 | pending |
+| སློབ་དཔོན་ཤེས་རབ་འབྱུང་གནས་བློ་གྲོས་ | Master Prajnakaramati | Day 185 | pending |
+| རྒྱལ་སྲས་ཐོགས་མེད་བཟང་པོ་ | Gyalse Thogme Zangpo | Day 185 | pending |
+| དགའ་སྟོན་ | celebration | Day 185 | pending |
+| བསྙེན་བཀུར་ | honoring and serving | Day 185 | pending |
+| ཟང་ཟིང་གི་སྦྱིན་པ་ | giving material things | Day 185 | pending |
+| ལམ་འགྲོ་མེད་པ་ | bad luck | Day 186 | pending |
+| སྙིང་སྟོབས་ | inner strength | Day 188 | pending |
+| ལྷའི་བུ་ཉི་མ་ | the sun, the child of the gods | Day 188 | pending |
+| གདུལ་བྱ་ | those they guide | Day 188 | pending |
+| རྡོ་རྗེ་རྒྱལ་མཚན་གྱི་མདོ་ | the _Vajradhvaja Sutra_ | Day 188 | pending |
+| ང་རྒྱལ་ (Chapter 7, positive sense) | confidence | Day 188 | pending |
+| འཇིག་རྟེན་པ་ | worldly people | Day 190 | pending |
+| འབྲོམ་སྟོན་པ་ | Dromtonpa | Day 191 | pending |
+| རྒྱ་གར་དམ་པ་ | Padampa Sangye | Day 191 | pending |
+| སྔགས་རྒན་ | an old mantra practitioner | Day 191 | pending |
+| ཨ་ཙ་ར་ | Indian yogi (wandering sadhu) | Day 191 | pending |
+| རྒྱལ་བའི་སྲས་ | children of the buddhas | Day 192 | pending |
+| བྲན་ | servant | Day 193 | pending |
+| བསླབ་པ་ | trainings | Day 195 | pending |
+| འདོད་པའི་ཡོན་ཏན་ | sense pleasures | Day 196 | pending |
+| སྒྲོལ་མ་ | Tara | Day 196 | pending |
+| དོར་བའི་དཔུང་ | the force of letting go | Day 197 | pending |
+| དྲན་པ་ | mindfulness | Day 198 | pending |
+| བླང་དོར་ | what to do and what to give up | Day 198 | pending |
+| ལོ་ཆེན་རིན་ཆེན་བཟང་པོ་ | the great translator Rinchen Zangpo | Day 199 | pending |
+| དམ་མཚམས་ | strict retreat | Day 199 | pending |
+| རང་འདོད་ཡིད་བྱེད་ | selfish thoughts | Day 199 | pending |
+| མཚན་འཛིན་ | grasping at things as real | Day 199 | pending |
+| མཁའ་འགྲོ་ཆོས་སྐྱོང་ | dakinis and Dharma protectors | Day 199 | pending |
+| རྨུགས་པ་ | dullness | Day 199 | pending |
+| དམ་བཅའ་ | vow | Day 200 | pending |
+| མ་ཎི་ | the mani mantra | Day 201 | pending |
