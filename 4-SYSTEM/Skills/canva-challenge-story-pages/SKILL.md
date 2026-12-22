@@ -82,20 +82,29 @@ Footer    unchanged from the duplicated page
 
 ### Build each page
 
-3. **Duplicate** page N−1.
-4. **Date:** double-click the date, select all, type the new line.
-5. **Headline:** double-click it, select all, type the text with manual line breaks.
-6. **Verse:** replace it line by line (triple-click a line, type), then the reference line the same way. Do not select all in the verse box: it disturbs the right-aligned reference. If a line wraps, undo and widen the box per the table.
-7. **Picture:** open the Canva folder panel, add `day<N>.png`, run **BG Remover**.
-8. In **Position → Arrange**, set width, height, X and Y (start with Y 649.9). Press Return after each value; a newline inside the typed text does not apply it, and the value can land on the next object selected.
-9. In **Position → Layers**, delete the old picture carried over from page N−1, so only the new one remains.
-10. **Centre the crop:** setting the size trims only the bottom, which can cut off feet. Double-click the picture, drag it inside the crop frame until top and bottom are trimmed equally, confirm, and check in a screenshot.
+Work with the Canva folder panel ("Photos for Challenge sharing") open. Wait about 1 second between key presses in a text box: without the wait, keys land out of order.
+
+3. **Duplicate** page N−1 and confirm the new page's number is N.
+4. **Date:** double-click the date, select all, type the new line. Click an empty area to deselect.
+5. **Headline:** double-click it, select all, type the first line. Press Shift+Enter and type the next line, and so on. Deselect.
+6. **Verse:** double-click the verse box and replace it line by line with the keyboard:
+    - Line 1: Ctrl+Home, Shift+End, type.
+    - Lines 2–4: ArrowRight, Shift+End, type.
+    - Reference: Ctrl+End, Shift+Home, type.
+
+    Do not triple-click a line: that also selects the line break, and the lines merge. Do not select all in the verse box: it disturbs the right-aligned reference. If a line wraps, undo and widen the box per the table.
+7. **Check the text** on the page against the day file before touching the picture. The blank line between verse and reference must still be there.
+8. **Picture:** click the picture carried over from page N−1, click **Replace** in the toolbar, then click `day<N>.png` in the folder panel. Replace keeps the frame's size and position and centres the crop, so nothing has to be resized, re-cropped or deleted. The thumbnails are not in number order: confirm the file name before clicking. Wait until the new picture shows; it can take 10 seconds.
+9. **Background:** click **BG Remover** and wait about 15 seconds. The Pixel Eraser panel may open by itself: close it with its X without clicking on the picture. Confirm the background is gone, because Canva does not always show that panel.
+10. **Confirm the frame:** width, height and X match the table, and the crop is trimmed equally at top and bottom. Leave Y for the centring steps below.
+
+If Replace cannot be used (for example the previous page has no picture, or its frame is not the standard size), add `day<N>.png` from the folder panel, run **BG Remover**, and set width, height, X and Y (start with 649.9) in **Position → Arrange**, pressing Return after each value. Then double-click the picture and drag it inside the crop frame until top and bottom are trimmed equally, and delete any old picture in **Position → Layers**.
 
 ### Centre the pictures
 
 11. Close all side panels and run [`scripts/canva-measure.js`](scripts/canva-measure.js) in the browser's JavaScript tool. Then run `await __run(<from>, <to>)` over the pages, at most about 55 pages per call.
 12. Run `__targets([<requested pages>])`. It lists `page>newY` for each page more than 10 px off.
-13. Select the first listed picture and open **Position**. For each listed page: `await __go(N)`, click the picture, `await __check(N)`, triple-click the Y field, type the new value, press Return. `__check` throws when the wrong object is selected, which stops a batch before it does damage. Batches of about 10 pages work well.
+13. Select the first listed picture and open **Position**. For each listed page: `await __go(N)`, click the picture, `await __check(N)`, triple-click the Y field, type the new value, press Return (a newline inside the typed text does not apply it). `__check` throws when the wrong object is selected, which stops a batch before it does damage. Batches of about 10 pages work well. With the standard frame, expect Y near 596 under a two-line headline and near 647 under a three-line one.
 14. Re-run the script, `__run` and `__report()`. Fix anything listed under `off`. Check pages listed under `missing` or `unreadable` by eye.
 
 The script only reads the page. All edits are made with real clicks and typing, never by scripting the design.
@@ -124,6 +133,8 @@ If the Canva connector is not available, tell the human and ask them to connect 
 
 ### Known traps
 
+- **Replace** and **BG Remover** shift sideways in the toolbar from one picture to the next, and a misplaced click can open the Pixel Eraser. Check each button's position before every click.
+- Dragging a thumbnail onto the picture may do nothing. Use **Replace**.
 - A click meant for **Position** can hit **Animate** and add an animation. Remove it if the panel that opens is not Position.
 - Canva may keep the previous picture's Y shown in the panel after deselection; trust `__check`, not the field.
 - If the measuring script finds no pages, the zoom or viewport differs from step 2.
