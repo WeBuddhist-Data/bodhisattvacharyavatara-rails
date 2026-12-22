@@ -477,3 +477,23 @@ All terms pending on 2026-10-27 were approved and promoted into the tables above
 | རྡོ་རྗེ་རྒྱལ་མཚན་གྱི་མདོ་ | the _Vajradhvaja Sutra_ | Day 188 | pending |
 | ང་རྒྱལ་ (Chapter 7, positive sense) | confidence | Day 188 | pending |
 | འཇིག་རྟེན་པ་ | worldly people | Day 190 | pending |
+| འབྲོམ་སྟོན་པ་ | Dromtonpa | Day 191 | pending |
+| རྒྱ་གར་དམ་པ་ | Padampa Sangye | Day 191 | pending |
+| སྔགས་རྒན་ | an old mantra practitioner | Day 191 | pending |
+| ཨ་ཙ་ར་ | Indian yogi (wandering sadhu) | Day 191 | pending |
+| རྒྱལ་བའི་སྲས་ | children of the buddhas | Day 192 | pending |
+| བྲན་ | servant | Day 193 | pending |
+| བསླབ་པ་ | trainings | Day 195 | pending |
+| འདོད་པའི་ཡོན་ཏན་ | sense pleasures | Day 196 | pending |
+| སྒྲོལ་མ་ | Tara | Day 196 | pending |
+| དོར་བའི་དཔུང་ | the force of letting go | Day 197 | pending |
+| དྲན་པ་ | mindfulness | Day 198 | pending |
+| བླང་དོར་ | what to do and what to give up | Day 198 | pending |
+| ལོ་ཆེན་རིན་ཆེན་བཟང་པོ་ | the great translator Rinchen Zangpo | Day 199 | pending |
+| དམ་མཚམས་ | strict retreat | Day 199 | pending |
+| རང་འདོད་ཡིད་བྱེད་ | selfish thoughts | Day 199 | pending |
+| མཚན་འཛིན་ | grasping at things as real | Day 199 | pending |
+| མཁའ་འགྲོ་ཆོས་སྐྱོང་ | dakinis and Dharma protectors | Day 199 | pending |
+| རྨུགས་པ་ | dullness | Day 199 | pending |
+| དམ་བཅའ་ | vow | Day 200 | pending |
+| མ་ཎི་ | the mani mantra | Day 201 | pending |
