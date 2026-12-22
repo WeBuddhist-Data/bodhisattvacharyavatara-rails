@@ -441,15 +441,15 @@ All terms pending on 2026-10-27 were approved and promoted into the tables above
 | ཚོགས་གཉིས་ | the two stores (of merit and wisdom) | Day 171 | pending |
 | སྒྱིད་ལུག་ | discouragement | Day 171 | pending |
 | བདག་ཉིད་བརྙས་པ་ | putting ourselves down | Day 171 | pending |
-| སྤྲོ་བ་ | joy (in doing good) | Day 171 | pending |
+| སྤྲོ་བ་ | enthusiasm (for doing good) | Day 171 | pending |
 | མི་ལུས་ | human body | Day 176 | pending |
 | ངན་འགྲོ་ | the lower realms | Day 176 | pending |
 | མངོན་མཐོ་ | higher rebirth | Day 176 | pending |
 | ངེས་ལེགས་ | final goodness (liberation and awakening) | Day 176 | pending |
-| ལག་བཟངས་ཀྱིས་ཞུས་པའི་མདོ་ | the _Sutra Requested by Subahu_ (Sanskrit name assumed) | Day 177 | pending |
+| ལག་བཟངས་ཀྱིས་ཞུས་པའི་མདོ་ | the _Sutra Requested by Subahu_ (Subahupariprccha) | Day 177 | pending |
 | སེམས་ཞུམ་ | lose heart | Day 177 | pending |
 | ཡིད་ཆེས་ | trust | Day 177 | pending |
-| མ་རིག་པ་ | ignorance (same English as རྨོངས་པ་; Hindi keeps them apart) | Day 178 | pending |
+| མ་རིག་པ་ | ignorance (English uses ignorance for རྨོངས་པ་ too; Hindi अज्ञान vs मोह) | Day 178 | pending |
 | ཕན་གནོད་ | benefit and harm | Day 178 | pending |
 | གཏར་བསྲེག་ | letting out blood and burning the wound | Day 179 | pending |
 | དཀའ་སྤྱད་ | hardship | Day 179 | pending |
