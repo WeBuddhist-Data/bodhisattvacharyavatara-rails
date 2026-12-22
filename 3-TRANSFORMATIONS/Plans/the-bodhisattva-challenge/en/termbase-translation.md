@@ -470,3 +470,10 @@ All terms pending on 2026-10-27 were approved and promoted into the tables above
 | དགའ་སྟོན་ | celebration | Day 185 | pending |
 | བསྙེན་བཀུར་ | honoring and serving | Day 185 | pending |
 | ཟང་ཟིང་གི་སྦྱིན་པ་ | giving material things | Day 185 | pending |
+| ལམ་འགྲོ་མེད་པ་ | bad luck | Day 186 | pending |
+| སྙིང་སྟོབས་ | inner strength | Day 188 | pending |
+| ལྷའི་བུ་ཉི་མ་ | the sun, the child of the gods | Day 188 | pending |
+| གདུལ་བྱ་ | those they guide | Day 188 | pending |
+| རྡོ་རྗེ་རྒྱལ་མཚན་གྱི་མདོ་ | the _Vajradhvaja Sutra_ | Day 188 | pending |
+| ང་རྒྱལ་ (Chapter 7, positive sense) | confidence | Day 188 | pending |
+| འཇིག་རྟེན་པ་ | worldly people | Day 190 | pending |
